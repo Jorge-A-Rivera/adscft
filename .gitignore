@@ -1,0 +1,34 @@
+# Compiled binaries
+ising_geodesic_flatspace
+ising_geodesic_ads2
+ising_ads2_debug
+ising_geodesic_debug
+ising_ads3_crit
+phi4_ads3_crit
+MyContTime
+wlmc
+*.dSYM/
+
+# Build artifacts
+*.o
+*.a
+
+# Output data files
+*.dat
+
+# Plots and figures
+*.png
+*.pdf
+
+# Third-party bundled libraries
+Evan/Eigen/
+
+# IDE
+.idea/
+
+# macOS
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
